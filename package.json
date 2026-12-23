@@ -1,0 +1,24 @@
+{
+  "name": "learning-playwright-automation",
+  "version": "1.0.0",
+  "description": "This repository contains my JavaScript\r and Playwright automation practice.",
+  "main": "hello.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sindhuja-Accellor/Sindhuja.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Sindhuja-Accellor/Sindhuja/issues"
+  },
+  "homepage": "https://github.com/Sindhuja-Accellor/Sindhuja#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.66.1"
+  }
+}
